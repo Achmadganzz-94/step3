@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rancho&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Stage 1 Step 3</title>
+</head>
+
+<body>
+    <!-- navbar -->
+    <header class="header">
+        <nav class="navbar bg-body-tertiary">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">
+                    <img src="images.png" alt="Logo" width="30" height="24" class="d-inline-block align-text-top">
+                    Data Keuangan Achmad
+                </a>
+            </div>
+        </nav>
+    </header>
+    <!-- nav end -->
+
+    <!-- main -->
+    <main>
+        <div class="container">
+        <div class="kotak-form">
+            <form id="formData1" class="data">
+                <h3>Masukkan Data Yang Diperlukan</h3>
+            <div class="form-floating mb-3">
+                <input type="text" class="form-control" id="namainput" placeholder="Masukkan Nama Pengeluaran">
+                <label for="namainput">Masukkan Nama Pengeluaran</label>
+            </div>
+            <div class="input-group mb-3">
+                <span class="input-prefix">Rp.</span>
+                <input type="number" class="form-control" id="nominal" placeholder="Nominal" step="1000" min="0">
+            </div>
+            <div class="tombol">
+                <button type="submit" class="btn btn-secondary">Submit</button>
+            </div>
+            </form>
+        </div>
+        <div class="kotak-hasil p-4 bg-white rounded shadow-sm">
+            <h3 class="fw-bold mb-3">Total Data</h3>
+            <button onclick="hapusSemuaData()" class="btn btn-danger btn-sm mb-3">
+                Hapus Semua Data
+            </button>
+        
+            <!-- Tempat Menampilkan Total Pengeluaran -->
+            <div class="alert alert-primary d-flex justify-content-between align-items-center mb-4">
+                <span class="fw-semibold">Total Pengeluaran:</span>
+                <span class="fs-5 fw-bold text-primary" id="totalPengeluaran">Rp 0</span>
+            </div>
+        
+            <!-- Tempat Daftar Card Data Hasil -->
+            <div class="hasil" id="hasilData"></div>
+        </div>
+        </div>
+    </main>
+    <!-- main end -->
+
+    <!-- footer -->
+    <footer class="footer">
+        <div class="footer-text">
+            <p>&copy; 2026 Achmad Ikwanul Mushthofa. Hubungi Kami Di:</p>
+        </div>
+        <div class="footer-icons">
+            <a href="https://www.instagram.com/achmad_ganzz/">
+                <i class="bi bi-instagram"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/achmad-ikwanul-mushthofa-87165b274/">
+                <i class="bi bi-linkedin"></i>
+            </a>
+        </div>
+    </footer>
+    <!-- footer end -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <script src="index.js"></script>
+</body>
+
+</html>

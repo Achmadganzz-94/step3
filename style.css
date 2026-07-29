@@ -1,0 +1,102 @@
+* {
+    margin: 0;
+    padding: 0;
+
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background-color: #000000;
+    color: #fffefe;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+
+
+}
+main {
+    flex:1;
+}
+
+.container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 20px;
+    max-width: 1200px;
+}
+.data {
+    background-color: #fffefe;
+    flex: 1;
+    padding: 15px;
+    margin: 15px;
+    font-size: 1rem;
+    max-width: 400px;
+    border-radius: 8px;
+    color:#000000;
+}
+.input-group {
+    display:flex;
+    align-items: center;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 0 12px;
+    background-color: #fff;
+}
+.input-prefix {
+    font-weight: bold;
+    color: #555;
+    margin-right: 8px;
+}
+.tombol {
+    margin-top: 30px;
+    display: flex;
+    width: 100%;
+    justify-content: center;
+}
+.kotak-hasil {
+    flex:2;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    text-align: center;
+    border-radius: 8px;
+    background-color: aliceblue;
+    gap: 15px;
+    margin: 15px;
+    padding: 15px;
+    color: #000000;
+    min-height: 350px;
+
+}
+.kotak-hasil h3 {
+    margin: 0;
+    border-bottom: 1px solid #000000;
+}
+.hasil {
+    max-height: 200px;
+    overflow-y: auto;
+    margin-top: 15px;
+    padding-right: 5px;
+    width: 100%;
+}
+.footer {
+    display: flex;
+    padding:15px 0p;
+    color: #000000;
+    flex-direction: column;
+    background-color: antiquewhite;
+    align-items: center;
+}
+.footer-text {
+    margin-top: 15px;
+}
+.footer-icons {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
